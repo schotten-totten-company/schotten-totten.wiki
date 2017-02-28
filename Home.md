@@ -7,7 +7,7 @@ _This aim of this project is to provide an open source implementation of the ama
 ***
 
 ### Last News :
-* First Version is available ! Some bug have been reported [here](https://github.com/bastienbarthet/schotten-totten/issues). Do not hesitate to try it and add some other bugs !!!  
+* Hot seat playable version available ! Some bug have been reported [here](https://github.com/bastienbarthet/schotten-totten/issues). Do not hesitate to try it and add some other bugs !!!  
 
 
 
