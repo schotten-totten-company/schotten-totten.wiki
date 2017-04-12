@@ -32,16 +32,16 @@ The player who succeeds in winning three adjacent boundary-stones, or a total of
 
 From six clans and nine boundary-stones, or...
 GAME MATERIALS 
-# 54 clan cards, in six colours (each colour representing a clan), each with values from 1 to 9; 
-# 9 boundary-stone cards;
+- 54 clan cards, in six colours (each colour representing a clan), each with values from 1 to 9; 
+- 9 boundary-stone cards;
 
 From the moved boundary-stone and the gathering clans, or...
 GAME PREPARATION 
-# Place the nine boundary-stone cards in a horizontal line between the two players. 
-# Shuffle all the clan cards. 
-# Each player receives six cards into their hands, keeping them secret from each other. 
-# The remaining cards are placed as a face-down deck on one end of the boundary-stones. 
-# Decide who begins (when more than one game is played, the winner of the previous game will begin the new one). 
+- Place the nine boundary-stone cards in a horizontal line between the two players. 
+- Shuffle all the clan cards. 
+- Each player receives six cards into their hands, keeping them secret from each other. 
+- The remaining cards are placed as a face-down deck on one end of the boundary-stones. 
+- Decide who begins (when more than one game is played, the winner of the previous game will begin the new one). 
 
 From the all-decisive battle on the sheep pasture, or...
 GAME PLAY 
